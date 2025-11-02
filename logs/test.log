@@ -1,0 +1,568 @@
+07:26:29.848 [main] INFO  com.api.listeners.TestListener -  Test suite started!!!
+07:26:29.874 [main] INFO  com.api.listeners.TestListener - startedloginTest
+07:26:29.874 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify login is working fine or not
+07:26:31.619 [main] INFO  com.api.listeners.TestListener - passed!!!loginTest
+07:26:31.624 [main] INFO  com.api.listeners.TestListener -  Test suite completed!!!
+08:03:49.087 [main] INFO  com.api.listeners.TestListener -  Test suite started!!!
+08:03:49.115 [main] INFO  com.api.listeners.TestListener - startedloginTest
+08:03:49.116 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify login is working fine or not
+08:03:50.209 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+08:03:50.212 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+08:03:50.213 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravikiran","password":"Ravi@7090"}
+08:03:50.906 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+08:03:50.910 [main] ERROR com.api.listeners.TestListener - Faillled!!!loginTest
+08:03:50.915 [main] INFO  com.api.listeners.TestListener -  Test suite completed!!!
+08:07:16.268 [main] INFO  com.api.listeners.TestListener -  Test suite started!!!
+08:07:16.289 [main] INFO  com.api.listeners.TestListener - startedloginTest
+08:07:16.290 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify login is working fine or not
+08:07:17.330 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+08:07:17.331 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+08:07:17.331 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravikiran","password":"Ravi@7090"}
+08:07:17.847 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+08:07:17.847 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 16 Feb 2025 02:37:16 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+08:07:17.848 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@261b9a37
+08:07:17.935 [main] INFO  com.api.listeners.TestListener - passed!!!loginTest
+08:07:17.938 [main] INFO  com.api.listeners.TestListener -  Test suite completed!!!
+09:28:26.788 [main] INFO  com.api.listeners.TestListener -  Test suite started!!!
+09:28:26.811 [main] INFO  com.api.listeners.TestListener - startedloginTest
+09:28:26.811 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify login is working fine or not
+09:28:27.960 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:28:27.960 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:28:27.960 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravikiran","password":"Ravi@7090"}
+09:28:28.495 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:28:28.496 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 03:58:23 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:28:28.496 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@4b765e92
+09:28:28.585 [main] INFO  com.api.listeners.TestListener - passed!!!loginTest
+09:28:28.590 [main] INFO  com.api.listeners.TestListener -  Test suite completed!!!
+09:35:12.997 [main] INFO  com.api.listeners.TestListener -  Test suite started!!!
+09:35:13.032 [main] INFO  com.api.listeners.TestListener - startedcreateAccountTest
+09:35:13.032 [main] INFO  com.api.listeners.TestListener - Descripttion!!! verify signup is working or not
+09:35:14.277 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:14.278 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:35:14.278 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravi1234","password":"ravi1234","email":"ravi1234@gmail.com","firstName":"Ravi","lastName":"kiran","mobileNumber":"6763233255"}
+09:35:14.866 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:400
+09:35:14.867 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=text/plain;charset=UTF-8
+Content-Length=33
+Date=Fri, 28 Mar 2025 04:05:09 GMT
+Connection=close
+09:35:14.867 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@1ef31f71
+09:35:14.899 [main] ERROR com.api.listeners.TestListener - Faillled!!!createAccountTest
+09:35:14.912 [main] INFO  com.api.listeners.TestListener - startedloginTest
+09:35:14.912 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify login is working fine or not
+09:35:14.931 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:14.931 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:35:14.931 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravikiran","password":"Ravi@7090"}
+09:35:15.105 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:35:15.106 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:05:09 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:35:15.106 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@7db40fd5
+09:35:15.168 [main] INFO  com.api.listeners.TestListener - passed!!!loginTest
+09:35:15.170 [main] INFO  com.api.listeners.TestListener - startedforgotPasswordTest
+09:35:15.171 [main] INFO  com.api.listeners.TestListener - Descripttion!!! verify signup is working or not
+09:35:15.184 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:15.184 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:35:15.184 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"email":"ravikirannagure@gmail.com"}
+09:35:15.294 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:500
+09:35:15.294 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:05:10 GMT
+Connection=close
+09:35:15.294 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@240f350a
+09:35:15.298 [main] INFO  com.api.listeners.TestListener - passed!!!forgotPasswordTest
+09:35:15.300 [main] INFO  com.api.listeners.TestListener - startedloginTest
+09:35:15.301 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify login is working fine or not
+09:35:15.307 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:15.307 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:35:15.308 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username": "uday123", "password": "uday123"}
+09:35:15.492 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:35:15.493 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:05:10 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:35:15.493 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@6bce313
+09:35:15.496 [main] INFO  com.api.listeners.TestListener - passed!!!loginTest
+09:35:15.498 [main] INFO  com.api.listeners.TestListener - startedloginTest
+09:35:15.499 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify login is working fine or not
+09:35:15.515 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:15.516 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:35:15.516 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username": "uday123", "password": "uday123"}
+09:35:15.685 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:35:15.686 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:05:10 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:35:15.686 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@15e8f9b2
+09:35:15.687 [main] INFO  com.api.listeners.TestListener - passed!!!loginTest
+09:35:15.688 [main] INFO  com.api.listeners.TestListener - startedupdateProfileTest
+09:35:15.689 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify profile Update
+09:35:15.695 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:15.695 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:35:15.695 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravikiran","password":"Ravi@7090"}
+09:35:15.891 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:35:15.892 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:05:10 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:35:15.892 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@7f3c0399
+09:35:15.900 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:15.900 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Authorization=Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYXZpa2lyYW4iLCJpYXQiOjE3NDMxMzQ3MTAsImV4cCI6MTc0MzEzODMxMH0.Erz6qXA0LV1jfiIo03smNNLp51PEViZpO8NbXh0V_Io
+Accept=*/*
+09:35:15.900 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:null
+09:35:16.023 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:35:16.023 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:05:10 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:35:16.023 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@29d25e65
+09:35:16.037 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:16.038 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Authorization=Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYXZpa2lyYW4iLCJpYXQiOjE3NDMxMzQ3MTAsImV4cCI6MTc0MzEzODMxMH0.Erz6qXA0LV1jfiIo03smNNLp51PEViZpO8NbXh0V_Io
+Accept=*/*
+Authorization=Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYXZpa2lyYW4iLCJpYXQiOjE3NDMxMzQ3MTAsImV4cCI6MTc0MzEzODMxMH0.Erz6qXA0LV1jfiIo03smNNLp51PEViZpO8NbXh0V_Io
+Content-Type=application/json
+09:35:16.038 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"firstName":"ravi","lastName":"kiran","email":"ravikirannagure@gmail.com","mobileNumber":"7090156205"}
+09:35:16.172 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:35:16.172 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:05:10 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:35:16.172 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@4f1afe8f
+09:35:16.173 [main] INFO  com.api.listeners.TestListener - passed!!!updateProfileTest
+09:35:16.175 [main] INFO  com.api.listeners.TestListener - startedf
+09:35:16.176 [main] INFO  com.api.listeners.TestListener - Descripttion!!!null
+09:35:16.177 [main] INFO  com.api.listeners.TestListener - passed!!!f
+09:35:16.178 [main] INFO  com.api.listeners.TestListener - startedgetProfileInfoTest
+09:35:16.178 [main] INFO  com.api.listeners.TestListener - Descripttion!!!validate the get profile
+09:35:16.186 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:16.187 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:35:16.187 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravikiran","password":"Ravi@7090"}
+09:35:16.369 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:35:16.370 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:05:11 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:35:16.370 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@7c8874ef
+09:35:16.376 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:35:16.376 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Authorization=Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYXZpa2lyYW4iLCJpYXQiOjE3NDMxMzQ3MTEsImV4cCI6MTc0MzEzODMxMX0.sgUOY_O72nCzEbPQrQTDpJuM0VGKEPDWhAutY4SR49k
+Accept=*/*
+09:35:16.376 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:null
+09:35:16.506 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:35:16.506 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:05:11 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:35:16.506 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@5d194314
+09:35:16.510 [main] INFO  com.api.listeners.TestListener - passed!!!getProfileInfoTest
+09:35:16.511 [main] INFO  com.api.listeners.TestListener -  Test suite completed!!!
+09:37:05.783 [main] INFO  com.api.listeners.TestListener -  Test suite started!!!
+09:37:05.807 [main] INFO  com.api.listeners.TestListener - startedcreateAccountTest
+09:37:05.807 [main] INFO  com.api.listeners.TestListener - Descripttion!!! verify signup is working or not
+09:37:07.003 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:37:07.004 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:37:07.004 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravi1234","password":"ravi1234","email":"ravi1234@gmail.com","firstName":"Ravi","lastName":"kiran","mobileNumber":"6763233255"}
+09:37:07.483 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:400
+09:37:07.483 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=text/plain;charset=UTF-8
+Content-Length=33
+Date=Fri, 28 Mar 2025 04:07:02 GMT
+Connection=close
+09:37:07.483 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@622d7e4
+09:37:07.507 [main] ERROR com.api.listeners.TestListener - Faillled!!!createAccountTest
+09:37:07.514 [main] INFO  com.api.listeners.TestListener - startedloginTest
+09:37:07.514 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify login is working fine or not
+09:37:07.528 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:37:07.528 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:37:07.528 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravikiran","password":"Ravi@7090"}
+09:37:07.712 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:37:07.712 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:07:02 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:37:07.712 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@38a4e2b0
+09:37:07.780 [main] INFO  com.api.listeners.TestListener - passed!!!loginTest
+09:37:07.783 [main] INFO  com.api.listeners.TestListener - startedforgotPasswordTest
+09:37:07.783 [main] INFO  com.api.listeners.TestListener - Descripttion!!! verify signup is working or not
+09:37:07.798 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:37:07.798 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:37:07.798 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"email":"ravikirannagure@gmail.com"}
+09:37:07.896 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:500
+09:37:07.896 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:07:02 GMT
+Connection=close
+09:37:07.897 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@4fb64e14
+09:37:07.899 [main] INFO  com.api.listeners.TestListener - passed!!!forgotPasswordTest
+09:37:07.900 [main] INFO  com.api.listeners.TestListener - startedupdateProfileTest
+09:37:07.900 [main] INFO  com.api.listeners.TestListener - Descripttion!!!Verify profile Update
+09:37:07.909 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:37:07.910 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:37:07.910 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravikiran","password":"Ravi@7090"}
+09:37:10.244 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:37:10.245 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:07:04 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:37:10.245 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@66f5b8fe
+09:37:10.256 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:37:10.256 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Authorization=Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYXZpa2lyYW4iLCJpYXQiOjE3NDMxMzQ4MjQsImV4cCI6MTc0MzEzODQyNH0._D7ESwT_l8qYVJKSjA0t45dfjkQ4M1YqXVU6A4FloqU
+Accept=*/*
+09:37:10.256 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:null
+09:37:10.372 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:37:10.372 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:07:05 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:37:10.372 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@24fba488
+09:37:10.385 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:37:10.386 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Authorization=Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYXZpa2lyYW4iLCJpYXQiOjE3NDMxMzQ4MjQsImV4cCI6MTc0MzEzODQyNH0._D7ESwT_l8qYVJKSjA0t45dfjkQ4M1YqXVU6A4FloqU
+Accept=*/*
+Authorization=Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYXZpa2lyYW4iLCJpYXQiOjE3NDMxMzQ4MjQsImV4cCI6MTc0MzEzODQyNH0._D7ESwT_l8qYVJKSjA0t45dfjkQ4M1YqXVU6A4FloqU
+Content-Type=application/json
+09:37:10.386 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"firstName":"ravi","lastName":"kiran","email":"ravikirannagure@gmail.com","mobileNumber":"7090156205"}
+09:37:10.492 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:37:10.493 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:07:05 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:37:10.493 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@6aa7e176
+09:37:10.493 [main] INFO  com.api.listeners.TestListener - passed!!!updateProfileTest
+09:37:10.496 [main] INFO  com.api.listeners.TestListener - startedgetProfileInfoTest
+09:37:10.496 [main] INFO  com.api.listeners.TestListener - Descripttion!!!validate the get profile
+09:37:10.502 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:37:10.503 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Accept=*/*
+Content-Type=application/json
+09:37:10.503 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:{"username":"ravikiran","password":"Ravi@7090"}
+09:37:10.677 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:37:10.677 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:07:05 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:37:10.677 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@66f16742
+09:37:10.683 [main] INFO  com.api.filters.LogginghFilter - BASE URI:http://64.227.160.186:8080
+09:37:10.684 [main] INFO  com.api.filters.LogginghFilter - REQUEST HEADER:Authorization=Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyYXZpa2lyYW4iLCJpYXQiOjE3NDMxMzQ4MjUsImV4cCI6MTc0MzEzODQyNX0.Hn5D4hBSqR6vlR982XZkkhZ5yQGMdCMiq0AhmyFx-aU
+Accept=*/*
+09:37:10.684 [main] INFO  com.api.filters.LogginghFilter - REQUEST PAYLOAD:null
+09:37:10.772 [main] INFO  com.api.filters.LogginghFilter - STATUS CODE:200
+09:37:10.772 [main] INFO  com.api.filters.LogginghFilter - RESPONSE HEADER:Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+Access-Control-Allow-Origin=https://swift.techwithjatin.com
+Access-Control-Allow-Methods=GET, POST, PUT, DELETE, OPTIONS
+Access-Control-Max-Age=3600
+Access-Control-Allow-Headers=Authorization, Content-Type, Accept
+Access-Control-Allow-Credentials=true
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Fri, 28 Mar 2025 04:07:05 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+09:37:10.772 [main] INFO  com.api.filters.LogginghFilter - RESPONSE BODY:io.restassured.internal.RestAssuredResponseImpl@33ec2c0c
+09:37:10.774 [main] INFO  com.api.listeners.TestListener - passed!!!getProfileInfoTest
+09:37:10.777 [main] INFO  com.api.listeners.TestListener -  Test suite completed!!!
